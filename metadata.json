@@ -1,0 +1,8 @@
+{
+  "name": "ZapGenius AI",
+  "description": "Uma plataforma de chat moderna e segura com integração nativa de IA, suporte a voz em tempo real e design intuitivo.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
